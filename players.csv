@@ -1,0 +1,301 @@
+Player_ID,Player_Name,Country,Category,Role,Status,Overall_Rating,Batting_Rating,Bowling_Rating,Fielding_Rating,Photo_URL
+IN001,Virat Kohli,India,Indian,Batter,Current,97,99,55,93,photos/1.jpg
+IN002,Rohit Sharma,India,Indian,Batter,Current,94,96,53,90,photos/2.jpg
+IN003,Ruturaj Gaikwad,India,Indian,Batter,Current,93,95,48,90,photos/3.jpg
+IN004,Shubman Gill,India,Indian,Batter,Current,93,95,51,90,photos/4.jpg
+IN005,Sai Sudharsan,India,Indian,Batter,Current,89,91,48,85,photos/5.jpg
+IN006,Yashasvi Jaiswal,India,Indian,Batter,Current,93,95,50,89,photos/6.jpg
+IN007,Abhishek Sharma,India,Indian,All-rounder,Current,92,87,90,87,photos/7.jpg
+IN008,Suryakumar Yadav,India,Indian,Batter,Current,96,98,55,92,photos/8.jpg
+IN009,Shreyas Iyer,India,Indian,Batter,Current,90,92,46,86,photos/9.jpg
+IN010,Rishabh Pant,India,Indian,Wicketkeeper,Current,92,93,45,90,photos/10.jpg
+IN011,KL Rahul,India,Indian,Wicketkeeper,Current,91,92,45,89,photos/11.jpg
+IN012,Sanju Samson,India,Indian,Wicketkeeper,Current,91,92,44,89,photos/12.jpg
+IN013,Ishan Kishan,India,Indian,Wicketkeeper,Current,88,89,43,86,photos/13.jpg
+IN014,Jitesh Sharma,India,Indian,Wicketkeeper,Current,83,84,37,81,photos/14.jpg
+IN015,Dhruv Jurel,India,Indian,Wicketkeeper,Current,85,86,40,83,photos/15.jpg
+IN016,Prabhsimran Singh,India,Indian,Wicketkeeper,Current,84,85,37,82,photos/16.jpg
+IN017,Rinku Singh,India,Indian,Batter,Current,89,91,47,85,photos/17.jpg
+IN018,Rajat Patidar,India,Indian,Batter,Current,88,90,47,84,photos/18.jpg
+IN019,Tilak Varma,India,Indian,Batter,Current,90,92,46,86,photos/19.jpg
+IN020,Devdutt Padikkal,India,Indian,Batter,Current,84,86,43,80,photos/20.jpg
+IN021,Prithvi Shaw,India,Indian,Batter,Current,82,84,39,78,photos/21.jpg
+IN022,Rahul Tripathi,India,Indian,Batter,Current,83,85,40,79,photos/22.jpg
+IN023,Nitish Rana,India,Indian,Batter,Current,85,87,41,81,photos/23.jpg
+IN024,Ajinkya Rahane,India,Indian,Batter,Current,84,86,43,80,photos/24.jpg
+IN025,Angkrish Raghuvanshi,India,Indian,Batter,Current,82,84,39,78,photos/25.jpg
+IN026,Manish Pandey,India,Indian,Batter,Current,82,84,41,78,photos/26.jpg
+IN027,Ramandeep Singh,India,Indian,All-rounder,Current,84,80,81,79,photos/27.jpg
+IN028,Anukul Roy,India,Indian,All-rounder,Current,80,75,78,75,photos/28.jpg
+IN029,Vaibhav Sooryavanshi,India,Indian,Batter,Current,82,84,40,78,photos/29.jpg
+IN030,Ayush Mhatre,India,Indian,Batter,Current,81,83,39,77,photos/30.jpg
+IN031,Sarfaraz Khan,India,Indian,Batter,Current,83,85,42,79,photos/31.jpg
+IN032,Shashank Singh,India,Indian,Batter,Current,86,88,45,82,photos/32.jpg
+IN033,Nehal Wadhera,India,Indian,Batter,Current,84,86,39,80,photos/33.jpg
+IN034,Priyansh Arya,India,Indian,Batter,Current,83,85,38,79,photos/34.jpg
+IN035,Ashutosh Sharma,India,Indian,Batter,Current,84,86,42,80,photos/35.jpg
+IN036,Sameer Rizvi,India,Indian,Batter,Current,82,84,41,78,photos/36.jpg
+IN037,Axar Patel,India,Indian,All-rounder,Current,91,86,89,86,photos/37.jpg
+IN038,Krunal Pandya,India,Indian,All-rounder,Current,86,84,81,81,photos/38.jpg
+IN039,Hardik Pandya,India,Indian,All-rounder,Current,92,89,88,87,photos/39.jpg
+IN040,Ravindra Jadeja,India,Indian,All-rounder,Current,94,89,92,89,photos/40.jpg
+IN041,Shivam Dube,India,Indian,All-rounder,Current,89,86,85,84,photos/41.jpg
+IN042,Venkatesh Iyer,India,Indian,All-rounder,Current,86,84,81,81,photos/42.jpg
+IN043,Washington Sundar,India,Indian,All-rounder,Current,85,81,82,80,photos/43.jpg
+IN044,Rahul Tewatia,India,Indian,All-rounder,Current,84,83,78,79,photos/44.jpg
+IN045,Shahrukh Khan,India,Indian,All-rounder,Current,82,80,77,77,photos/45.jpg
+IN046,Nitish Kumar Reddy,India,Indian,All-rounder,Current,86,84,81,81,photos/46.jpg
+IN047,Harpreet Brar,India,Indian,All-rounder,Current,82,77,80,77,photos/47.jpg
+IN048,Musheer Khan,India,Indian,All-rounder,Current,80,77,76,75,photos/48.jpg
+IN049,Bhuvneshwar Kumar,India,Indian,Bowler,Current,90,58,92,85,photos/49.jpg
+IN050,Jasprit Bumrah,India,Indian,Bowler,Current,99,65,99,94,photos/50.jpg
+IN051,Mohammed Siraj,India,Indian,Bowler,Current,89,53,91,84,photos/51.jpg
+IN052,Mohammed Shami,India,Indian,Bowler,Current,91,58,93,86,photos/52.jpg
+IN053,Arshdeep Singh,India,Indian,Bowler,Current,90,58,92,85,photos/53.jpg
+IN054,Mukesh Kumar,India,Indian,Bowler,Current,82,46,84,77,photos/54.jpg
+IN055,Prasidh Krishna,India,Indian,Bowler,Current,86,52,88,81,photos/55.jpg
+IN056,Kuldeep Yadav,India,Indian,Bowler,Current,92,58,94,87,photos/56.jpg
+IN057,Yuzvendra Chahal,India,Indian,Bowler,Current,91,57,93,86,photos/57.jpg
+IN058,Varun Chakravarthy,India,Indian,Bowler,Current,91,57,93,86,photos/58.jpg
+IN059,Suyash Sharma,India,Indian,Bowler,Current,81,48,83,76,photos/59.jpg
+IN060,T Natarajan,India,Indian,Bowler,Current,86,53,88,81,photos/60.jpg
+IN061,Khaleel Ahmed,India,Indian,Bowler,Current,84,48,86,79,photos/61.jpg
+IN062,Avesh Khan,India,Indian,Bowler,Current,85,50,87,80,photos/62.jpg
+IN063,Mayank Yadav,India,Indian,Bowler,Current,87,53,89,82,photos/63.jpg
+IN064,Tushar Deshpande,India,Indian,Bowler,Current,83,48,85,78,photos/64.jpg
+IN065,Sandeep Sharma,India,Indian,Bowler,Current,87,51,89,82,photos/65.jpg
+IN066,Ravi Bishnoi,India,Indian,Bowler,Current,89,53,91,84,photos/66.jpg
+IN067,R Sai Kishore,India,Indian,Bowler,Current,84,49,86,79,photos/67.jpg
+IN068,Harshal Patel,India,Indian,Bowler,Current,86,51,88,81,photos/68.jpg
+IN069,Ishant Sharma,India,Indian,Bowler,Current,82,47,84,77,photos/69.jpg
+IN070,Deepak Chahar,India,Indian,Bowler,Current,86,51,88,81,photos/70.jpg
+IN071,Kartik Tyagi,India,Indian,Bowler,Current,81,46,83,76,photos/71.jpg
+IN072,Umran Malik,India,Indian,Bowler,Current,82,47,84,77,photos/72.jpg
+IN073,Yash Dayal,India,Indian,Bowler,Current,83,50,85,78,photos/73.jpg
+IN074,Anshul Kamboj,India,Indian,Bowler,Current,81,47,83,76,photos/74.jpg
+IN075,Harshit Rana,India,Indian,Bowler,Current,87,52,89,82,photos/75.jpg
+IN076,Rasikh Dar,India,Indian,Bowler,Current,80,45,82,75,photos/76.jpg
+IN077,MS Dhoni,India,Indian,Wicketkeeper,Former,97,99,48,93,photos/77.jpg
+IN078,Suresh Raina,India,Indian,Batter,Former,93,95,50,89,photos/78.jpg
+IN079,Yuvraj Singh,India,Indian,All-rounder,Former,94,92,89,89,photos/79.jpg
+IN080,Virender Sehwag,India,Indian,Batter,Former,94,96,49,90,photos/80.jpg
+IN081,Yusuf Pathan,India,Indian,All-rounder,Former,89,85,86,84,photos/81.jpg
+IN082,Harbhajan Singh,India,Indian,Bowler,Former,90,56,92,85,photos/82.jpg
+IN083,Robin Uthappa,India,Indian,Wicketkeeper,Former,87,88,41,85,photos/83.jpg
+IN084,Ambati Rayudu,India,Indian,Batter,Former,88,90,44,84,photos/84.jpg
+IN085,Gautam Gambhir,India,Indian,Batter,Former,90,92,47,86,photos/85.jpg
+IN086,Irfan Pathan,India,Indian,All-rounder,Former,86,83,82,81,photos/86.jpg
+IN087,Zaheer Khan,India,Indian,Bowler,Former,91,55,93,86,photos/87.jpg
+IN088,Ashish Nehra,India,Indian,Bowler,Former,88,56,90,83,photos/88.jpg
+IN089,Murali Vijay,India,Indian,Batter,Former,85,87,40,81,photos/89.jpg
+IN090,Dinesh Karthik,India,Indian,Wicketkeeper,Former,89,90,45,87,photos/90.jpg
+IN091,Sreesanth,India,Indian,Bowler,Former,83,48,85,78,photos/91.jpg
+IN092,RP Singh,India,Indian,Bowler,Former,85,53,87,80,photos/92.jpg
+IN093,Munaf Patel,India,Indian,Bowler,Former,82,48,84,77,photos/93.jpg
+IN094,Pragyan Ojha,India,Indian,Bowler,Former,84,48,86,79,photos/94.jpg
+IN095,VVS Laxman,India,Indian,Batter,Former,86,88,42,82,photos/95.jpg
+IN096,Ajit Agarkar,India,Indian,Bowler,Former,84,49,86,79,photos/96.jpg
+IN097,Ravichandran Ashwin,India,Indian,Bowler,Former,92,59,94,87,photos/97.jpg
+IN098,Piyush Chawla,India,Indian,Bowler,Current,86,51,88,81,photos/98.jpg
+IN099,Amit Mishra,India,Indian,Bowler,Former,87,55,89,82,photos/99.jpg
+IN100,Shikhar Dhawan,India,Indian,Batter,Former,91,93,47,87,photos/100.jpg
+OS001,Jos Buttler,England,Overseas,Wicketkeeper,Current,96,97,49,94,photos/101.jpg
+OS002,Travis Head,Australia,Overseas,Batter,Current,94,96,49,90,photos/102.jpg
+OS003,Phil Salt,England,Overseas,Wicketkeeper,Current,91,92,47,89,photos/103.jpg
+OS004,Finn Allen,New Zealand,Overseas,Batter,Current,89,91,48,85,photos/104.jpg
+OS005,Tim Seifert,New Zealand,Overseas,Wicketkeeper,Current,86,87,41,84,photos/105.jpg
+OS006,Cameron Green,Australia,Overseas,All-rounder,Current,92,90,87,87,photos/106.jpg
+OS007,Rachin Ravindra,New Zealand,Overseas,All-rounder,Current,88,85,84,83,photos/107.jpg
+OS008,Matheesha Pathirana,Sri Lanka,Overseas,Bowler,Current,90,58,92,85,photos/108.jpg
+OS009,Mustafizur Rahman,Bangladesh,Overseas,Bowler,Current,88,55,90,83,photos/109.jpg
+OS010,Jacob Duffy,New Zealand,Overseas,Bowler,Current,84,49,86,79,photos/110.jpg
+OS011,Jordan Cox,England,Overseas,Wicketkeeper,Current,84,85,38,82,photos/111.jpg
+OS012,Josh Hazlewood,Australia,Overseas,Bowler,Current,93,59,95,88,photos/112.jpg
+OS013,Nuwan Thushara,Sri Lanka,Overseas,Bowler,Current,84,48,86,79,photos/113.jpg
+OS014,Romario Shepherd,West Indies,Overseas,All-rounder,Current,85,80,83,80,photos/114.jpg
+OS015,Tim David,Singapore,Overseas,Batter,Current,89,91,47,85,photos/115.jpg
+OS016,Pat Cummins,Australia,Overseas,Bowler,Current,94,60,96,89,photos/116.jpg
+OS017,Heinrich Klaasen,South Africa,Overseas,Wicketkeeper,Current,96,97,49,94,photos/117.jpg
+OS018,Kamindu Mendis,Sri Lanka,Overseas,All-rounder,Current,85,83,80,80,photos/118.jpg
+OS019,Eshan Malinga,Sri Lanka,Overseas,Bowler,Current,82,50,84,77,photos/119.jpg
+OS020,Liam Livingstone,England,Overseas,All-rounder,Current,91,90,85,86,photos/120.jpg
+OS021,Jack Edwards,Australia,Overseas,All-rounder,Current,82,80,77,77,photos/121.jpg
+OS022,Aiden Markram,South Africa,Overseas,Batter,Current,89,91,47,85,photos/122.jpg
+OS023,Nicholas Pooran,West Indies,Overseas,Wicketkeeper,Current,95,96,50,93,photos/123.jpg
+OS024,Mitchell Marsh,Australia,Overseas,All-rounder,Current,91,88,87,86,photos/124.jpg
+OS025,Josh Inglis,Australia,Overseas,Wicketkeeper,Current,89,90,42,87,photos/125.jpg
+OS026,Wanindu Hasaranga,Sri Lanka,Overseas,All-rounder,Current,91,86,89,86,photos/126.jpg
+OS027,Anrich Nortje,South Africa,Overseas,Bowler,Current,87,51,89,82,photos/127.jpg
+OS028,David Miller,South Africa,Overseas,Batter,Current,90,92,48,86,photos/128.jpg
+OS029,Tristan Stubbs,South Africa,Overseas,Batter,Current,91,93,46,87,photos/129.jpg
+OS030,Kyle Jamieson,New Zealand,Overseas,Bowler,Current,85,53,87,80,photos/130.jpg
+OS031,Lungi Ngidi,South Africa,Overseas,Bowler,Current,86,54,88,81,photos/131.jpg
+OS032,Glenn Phillips,New Zealand,Overseas,All-rounder,Current,89,88,83,84,photos/132.jpg
+OS033,Kagiso Rabada,South Africa,Overseas,Bowler,Current,94,62,96,89,photos/133.jpg
+OS034,Rashid Khan,Afghanistan,Overseas,Bowler,Current,97,62,99,92,photos/134.jpg
+OS035,Jason Holder,West Indies,Overseas,All-rounder,Current,87,82,85,82,photos/135.jpg
+OS036,Quinton de Kock,South Africa,Overseas,Wicketkeeper,Current,91,92,46,89,photos/136.jpg
+OS037,Will Jacks,England,Overseas,All-rounder,Current,90,87,86,85,photos/137.jpg
+OS038,Mitchell Santner,New Zealand,Overseas,All-rounder,Current,87,83,84,82,photos/138.jpg
+OS039,Corbin Bosch,South Africa,Overseas,All-rounder,Current,82,79,78,77,photos/139.jpg
+OS040,Sherfane Rutherford,West Indies,Overseas,Batter,Current,86,88,41,82,photos/140.jpg
+OS041,Marco Jansen,South Africa,Overseas,All-rounder,Current,90,87,86,85,photos/141.jpg
+OS042,Marcus Stoinis,Australia,Overseas,All-rounder,Current,90,86,87,85,photos/142.jpg
+OS043,Cooper Connolly,Australia,Overseas,All-rounder,Current,83,82,77,78,photos/143.jpg
+OS044,Xavier Bartlett,Australia,Overseas,Bowler,Current,84,52,86,79,photos/144.jpg
+OS045,Ben Dwarshuis,Australia,Overseas,Bowler,Current,83,50,85,78,photos/145.jpg
+OS046,Azmatullah Omarzai,Afghanistan,Overseas,All-rounder,Current,87,85,82,82,photos/146.jpg
+OS047,Lockie Ferguson,New Zealand,Overseas,Bowler,Current,88,54,90,83,photos/147.jpg
+OS048,Mitch Owen,Australia,Overseas,All-rounder,Current,84,81,80,79,photos/148.jpg
+OS049,Dasun Shanaka,Sri Lanka,Overseas,All-rounder,Current,84,83,78,79,photos/149.jpg
+OS050,Donovan Ferreira,South Africa,Overseas,All-rounder,Current,85,83,80,80,photos/150.jpg
+OS051,Jofra Archer,England,Overseas,Bowler,Current,91,57,93,86,photos/151.jpg
+OS052,Kwena Maphaka,South Africa,Overseas,Bowler,Current,80,44,82,75,photos/152.jpg
+OS053,Lhuan-dre Pretorius,South Africa,Overseas,Wicketkeeper,Current,81,82,38,79,photos/153.jpg
+OS054,Nandre Burger,South Africa,Overseas,Bowler,Current,85,51,87,80,photos/154.jpg
+OS055,Sam Curran,England,Overseas,All-rounder,Current,90,85,88,85,photos/155.jpg
+OS056,Shimron Hetmyer,West Indies,Overseas,Batter,Current,89,91,46,85,photos/156.jpg
+OS057,Adam Milne,New Zealand,Overseas,Bowler,Current,84,52,86,79,photos/157.jpg
+OS058,Dewald Brevis,South Africa,Overseas,Batter,Current,87,89,46,83,photos/158.jpg
+OS059,Noor Ahmad,Afghanistan,Overseas,Bowler,Current,89,54,91,84,photos/159.jpg
+OS060,Nathan Ellis,Australia,Overseas,Bowler,Current,87,55,89,82,photos/160.jpg
+OS061,Jamie Overton,England,Overseas,All-rounder,Current,84,81,80,79,photos/161.jpg
+OS062,Akeal Hosein,West Indies,Overseas,Bowler,Current,85,53,87,80,photos/162.jpg
+OS063,Rovman Powell,West Indies,Overseas,Batter,Current,86,88,42,82,photos/163.jpg
+OS064,Sunil Narine,West Indies,Overseas,All-rounder,Current,94,89,92,89,photos/164.jpg
+OS065,AB de Villiers,South Africa,Overseas,Batter,Former,99,99,57,95,photos/165.jpg
+OS066,Chris Gayle,West Indies,Overseas,Batter,Former,97,99,52,93,photos/166.jpg
+OS067,David Warner,Australia,Overseas,Batter,Former,96,98,54,92,photos/167.jpg
+OS068,Faf du Plessis,South Africa,Overseas,Batter,Former,93,95,52,89,photos/168.jpg
+OS069,Andre Russell,West Indies,Overseas,All-rounder,Former,97,95,92,92,photos/169.jpg
+OS070,Kieron Pollard,West Indies,Overseas,All-rounder,Former,95,91,92,90,photos/170.jpg
+OS071,Dwayne Bravo,West Indies,Overseas,All-rounder,Former,92,91,86,87,photos/171.jpg
+OS072,Shane Watson,Australia,Overseas,All-rounder,Former,93,91,88,88,photos/172.jpg
+OS073,Lasith Malinga,Sri Lanka,Overseas,Bowler,Former,96,62,98,91,photos/173.jpg
+OS074,Brendon McCullum,New Zealand,Overseas,Batter,Former,91,93,47,87,photos/174.jpg
+OS075,Matthew Hayden,Australia,Overseas,Batter,Former,90,92,48,86,photos/175.jpg
+OS076,Shane Warne,Australia,Overseas,Bowler,Former,96,61,98,91,photos/176.jpg
+OS077,Dale Steyn,South Africa,Overseas,Bowler,Former,95,61,97,90,photos/177.jpg
+OS078,Jacques Kallis,South Africa,Overseas,All-rounder,Former,97,93,94,92,photos/178.jpg
+OS079,Adam Gilchrist,Australia,Overseas,Wicketkeeper,Former,95,96,48,93,photos/179.jpg
+OS080,Michael Hussey,Australia,Overseas,Batter,Former,92,94,51,88,photos/180.jpg
+OS081,Ricky Ponting,Australia,Overseas,Batter,Former,90,92,46,86,photos/181.jpg
+OS082,Kevin Pietersen,England,Overseas,Batter,Former,91,93,50,87,photos/182.jpg
+OS083,Mahela Jayawardene,Sri Lanka,Overseas,Batter,Former,90,92,47,86,photos/183.jpg
+OS084,Kumar Sangakkara,Sri Lanka,Overseas,Wicketkeeper,Former,92,93,46,90,photos/184.jpg
+OS085,Sanath Jayasuriya,Sri Lanka,Overseas,All-rounder,Former,91,88,87,86,photos/185.jpg
+OS086,Daniel Vettori,New Zealand,Overseas,Bowler,Former,87,51,89,82,photos/186.jpg
+OS087,Morne Morkel,South Africa,Overseas,Bowler,Former,89,56,91,84,photos/187.jpg
+OS088,Shaun Marsh,Australia,Overseas,Batter,Former,89,91,44,85,photos/188.jpg
+OS089,JP Duminy,South Africa,Overseas,All-rounder,Former,88,84,85,83,photos/189.jpg
+OS090,Ross Taylor,New Zealand,Overseas,Batter,Former,88,90,43,84,photos/190.jpg
+OS091,Shakib Al Hasan,Bangladesh,Overseas,All-rounder,Former,92,89,88,87,photos/191.jpg
+OS092,Mashrafe Mortaza,Bangladesh,Overseas,Bowler,Former,84,51,86,79,photos/192.jpg
+OS093,Tillakaratne Dilshan,Sri Lanka,Overseas,Batter,Former,89,91,47,85,photos/193.jpg
+OS094,Thisara Perera,Sri Lanka,Overseas,All-rounder,Former,88,83,86,83,photos/194.jpg
+OS095,Brad Hodge,Australia,Overseas,Batter,Former,87,89,43,83,photos/195.jpg
+OS096,Andrew Symonds,Australia,Overseas,All-rounder,Former,92,87,90,87,photos/196.jpg
+OS097,Graeme Smith,South Africa,Overseas,Batter,Former,87,89,44,83,photos/197.jpg
+OS098,Herschelle Gibbs,South Africa,Overseas,Batter,Former,88,90,45,84,photos/198.jpg
+OS099,Ryan ten Doeschate,Netherlands,Overseas,All-rounder,Former,86,84,81,81,photos/199.jpg
+OS100,Shoaib Akhtar,Pakistan,Overseas,Bowler,Former,88,55,90,83,photos/200.jpg
+IN101,Mayank Agarwal,India,Indian,Batter,Current,86,88,20,78,photos/201.jpg
+IN102,Karun Nair,India,Indian,Batter,Current,84,87,25,76,photos/202.jpg
+IN103,Deepak Hooda,India,Indian,All-Rounder,Current,83,84,72,78,photos/203.jpg
+IN104,Vijay Shankar,India,Indian,All-Rounder,Current,82,84,76,79,photos/204.jpg
+IN105,Shahbaz Ahmed,India,Indian,All-Rounder,Current,82,78,82,84,photos/205.jpg
+IN106,Mahipal Lomror,India,Indian,All-Rounder,Current,80,82,70,78,photos/206.jpg
+IN107,Lalit Yadav,India,Indian,All-Rounder,Current,79,78,76,80,photos/207.jpg
+IN108,Riyan Parag,India,Indian,All-Rounder,Current,89,91,78,86,photos/208.jpg
+IN109,Abhinav Manohar,India,Indian,Batter,Current,80,84,20,75,photos/209.jpg
+IN110,Anmolpreet Singh,India,Indian,Batter,Current,81,84,20,76,photos/210.jpg
+IN111,Abhishek Porel,India,Indian,Wicket-Keeper,Current,83,85,20,84,photos/211.jpg
+IN112,KS Bharat,India,Indian,Wicket-Keeper,Current,81,80,20,86,photos/212.jpg
+IN113,Vishnu Vinod,India,Indian,Wicket-Keeper,Current,80,83,20,82,photos/213.jpg
+IN114,Sheldon Jackson,India,Indian,Wicket-Keeper,Current,82,84,20,85,photos/214.jpg
+IN115,N Jagadeesan,India,Indian,Wicket-Keeper,Current,84,87,20,84,photos/215.jpg
+IN116,Upendra Yadav,India,Indian,Wicket-Keeper,Current,78,78,20,80,photos/216.jpg
+IN117,Aryan Juyal,India,Indian,Wicket-Keeper,Current,78,80,20,82,photos/217.jpg
+IN118,Anuj Rawat,India,Indian,Wicket-Keeper,Current,81,83,20,82,photos/218.jpg
+IN119,Kumar Kushagra,India,Indian,Wicket-Keeper,Current,79,82,20,78,photos/219.jpg
+IN120,Swastik Chikara,India,Indian,Batter,Current,78,82,20,75,photos/220.jpg
+IN121,Harnoor Singh,India,Indian,Batter,Current,78,81,20,76,photos/221.jpg
+IN122,Pradosh Ranjan Paul,India,Indian,Batter,Current,79,82,20,77,photos/222.jpg
+IN123,Shivam Singh,India,Indian,All-Rounder,Current,78,79,72,76,photos/223.jpg
+IN124,Abdul Samad,India,Indian,Batter,Current,84,88,35,78,photos/224.jpg
+IN125,Urvil Patel,India,Indian,Wicket-Keeper,Current,82,84,20,78,photos/225.jpg
+IN126,Rahul Chahar,India,Indian,Bowler,Current,85,45,89,82,photos/226.jpg
+IN127,Mayank Markande,India,Indian,Bowler,Current,82,42,86,78,photos/227.jpg
+IN128,Shreyas Gopal,India,Indian,All-Rounder,Current,81,72,84,80,photos/228.jpg
+IN129,Mohsin Khan,India,Indian,Bowler,Current,84,35,90,82,photos/229.jpg
+IN130,Akash Madhwal,India,Indian,Bowler,Current,83,25,89,78,photos/230.jpg
+IN131,Arshad Khan,India,Indian,All-Rounder,Current,80,72,82,78,photos/231.jpg
+IN132,Simarjeet Singh,India,Indian,Bowler,Current,80,30,84,78,photos/232.jpg
+IN133,Shivam Mavi,India,Indian,Bowler,Current,82,35,87,80,photos/233.jpg
+IN134,Ankit Rajpoot,India,Indian,Bowler,Current,78,20,83,75,photos/234.jpg
+IN135,Chetan Sakariya,India,Indian,Bowler,Current,82,35,86,80,photos/235.jpg
+IN136,Navdeep Saini,India,Indian,Bowler,Current,83,30,88,82,photos/236.jpg
+IN137,Umesh Yadav,India,Indian,Bowler,Current,84,25,89,78,photos/237.jpg
+IN138,Jaydev Unadkat,India,Indian,Bowler,Current,83,35,86,80,photos/238.jpg
+IN139,Manav Suthar,India,Indian,Bowler,Current,78,40,82,78,photos/239.jpg
+IN140,Kumar Kartikeya,India,Indian,Bowler,Current,80,35,84,80,photos/240.jpg
+IN141,Shivam Sharma,India,Indian,Bowler,Current,77,30,81,75,photos/241.jpg
+IN142,Krishnappa Gowtham,India,Indian,All-Rounder,Current,82,75,83,80,photos/242.jpg
+IN143,Jalaj Saxena,India,Indian,All-Rounder,Current,82,76,85,80,photos/243.jpg
+IN144,Baba Aparajith,India,Indian,All-Rounder,Current,81,82,78,80,photos/244.jpg
+IN145,Baba Indrajith,India,Indian,Batter,Current,80,83,25,78,photos/245.jpg
+IN146,Harpreet Singh Bhatia,India,Indian,Batter,Current,80,83,20,76,photos/246.jpg
+IN147,Manan Vohra,India,Indian,Batter,Current,81,84,20,76,photos/247.jpg
+IN148,Akshath Reddy,India,Indian,Batter,Current,78,81,20,75,photos/248.jpg
+IN149,Abhimanyu Easwaran,India,Indian,Batter,Current,84,87,20,80,photos/249.jpg
+IN150,Akash Deep,India,Indian,Bowler,Current,84,35,89,82,photos/250.jpg
+IN151,Vidwath Kaverappa,India,Indian,Bowler,Current,81,25,86,80,photos/251.jpg
+IN152,Vyshak Vijaykumar,India,Indian,Bowler,Current,82,30,86,82,photos/252.jpg
+IN153,Yash Thakur,India,Indian,Bowler,Current,82,30,87,78,photos/253.jpg
+IN154,Pravin Dubey,India,Indian,Bowler,Current,78,35,82,78,photos/254.jpg
+IN155,Arjun Tendulkar,India,Indian,All-Rounder,Current,78,72,80,76,photos/255.jpg
+IN156,Rajvardhan Hangargekar,India,Indian,All-Rounder,Current,81,78,84,82,photos/256.jpg
+IN157,Raj Bawa,India,Indian,All-Rounder,Current,80,82,82,80,photos/257.jpg
+IN158,Nishant Sindhu,India,Indian,All-Rounder,Current,79,80,78,78,photos/258.jpg
+IN159,Harvik Desai,India,Indian,Wicket-Keeper,Current,78,80,20,80,photos/259.jpg
+IN160,Shubham Dubey,India,Indian,Batter,Current,80,84,20,76,photos/260.jpg
+IN161,Prashant Veer,India,Indian,All-Rounder,Current,78,78,76,78,photos/261.jpg
+IN162,Suyash Prabhudessai,India,Indian,Batter,Current,80,83,30,78,photos/262.jpg
+IN163,Akash Singh,India,Indian,Bowler,Current,79,25,84,76,photos/263.jpg
+IN164,Karthik Sharma,India,Indian,Batter,Current,78,80,25,72,photos/264.jpg
+IN165,Vaibhav Arora,India,Indian,Bowler,Current,82,25,86,80,photos/265.jpg
+IN166,Mukesh Choudhary,India,Indian,Bowler,Current,81,25,85,78,photos/266.jpg
+IN167,Yudhvir Singh Charak,India,Indian,All-Rounder,Current,80,70,84,78,photos/267.jpg
+IN168,Abid Mushtaq,India,Indian,All-Rounder,Current,79,75,82,78,photos/268.jpg
+IN169,Prerak Mankad,India,Indian,All-Rounder,Current,81,82,78,80,photos/269.jpg
+IN170,Kartik Tyagi,India,Indian,Bowler,Current,82,30,87,80,photos/270.jpg
+IN171,Kapil Dev,India,Indian,All-Rounder,Former,96,94,96,92,photos/271.jpg
+IN172,Sachin Tendulkar,India,Indian,Batter,Former,96,99,45,94,photos/272.jpg
+IN173,K Srikkanth,India,Indian,Batter,Former,92,95,35,88,photos/273.jpg
+IN174,S Badrinath,India,Indian,Batter,Former,86,89,25,82,photos/274.jpg
+IN175,Parthiv Patel,India,Indian,Wicket-Keeper,Former,88,90,20,86,photos/275.jpg
+IN176,Naman Ojha,India,Indian,Wicket-Keeper,Former,87,89,20,84,photos/276.jpg
+IN177,Sourav Ganguly,India,Indian,Batter,Former,94,96,65,88,photos/277.jpg
+IN178,Rahul Dravid,India,Indian,Batter,Former,95,96,25,94,photos/278.jpg
+IN179,Anil Kumble,India,Indian,Bowler,Former,95,45,98,90,photos/279.jpg
+IN180,Javagal Srinath,India,Indian,Bowler,Former,92,40,95,86,photos/280.jpg
+IN181,Ajay Jadeja,India,Indian,Batter,Former,89,91,35,90,photos/281.jpg
+IN182,Mohammad Kaif,India,Indian,Batter,Former,88,86,25,96,photos/282.jpg
+IN183,Dinesh Mongia,India,Indian,All-Rounder,Former,85,87,72,82,photos/283.jpg
+IN184,Murali Kartik,India,Indian,Bowler,Former,87,45,90,84,photos/284.jpg
+IN185,Venkatesh Prasad,India,Indian,Bowler,Former,89,35,92,86,photos/285.jpg
+IN186,Aakash Chopra,India,Indian,Batter,Former,83,85,20,80,photos/286.jpg
+IN187,Wasim Jaffer,India,Indian,Batter,Former,88,91,20,82,photos/287.jpg
+IN188,Sanjay Bangar,India,Indian,All-Rounder,Former,86,85,78,82,photos/288.jpg
+IN189,Saba Karim,India,Indian,Wicket-Keeper,Former,85,86,20,88,photos/289.jpg
+IN190,Sameer Dighe,India,Indian,Wicket-Keeper,Former,84,84,20,86,photos/290.jpg
+IN191,Deep Dasgupta,India,Indian,Wicket-Keeper,Former,84,85,20,84,photos/291.jpg
+IN192,Nikhil Chopra,India,Indian,All-Rounder,Former,82,75,84,80,photos/292.jpg
+IN193,Rohan Gavaskar,India,Indian,Batter,Former,82,84,35,80,photos/293.jpg
+IN194,Ajay Ratra,India,Indian,Wicket-Keeper,Former,82,83,20,82,photos/294.jpg
+IN195,Amit Bhandari,India,Indian,Bowler,Former,80,25,84,78,photos/295.jpg
+IN196,Aavishkar Salvi,India,Indian,Bowler,Former,82,30,86,80,photos/296.jpg
+IN197,Hrishikesh Kanitkar,India,Indian,All-Rounder,Former,85,86,78,82,photos/297.jpg
+IN198,Shiv Sunder Das,India,Indian,Batter,Former,83,86,20,80,photos/298.jpg
+IN199,Amol Muzumdar,India,Indian,Batter,Former,84,88,20,82,photos/299.jpg
+IN200,Sairaj Bahutule,India,Indian,All-Rounder,Former,84,78,86,82,photos/300.jpg
